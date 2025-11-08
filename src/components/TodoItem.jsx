@@ -13,7 +13,9 @@ function TodoItem({ todo }) {
     }
 
     const toggleCompleted = () => {
-        toggleComplete(todo.id)
+        if(!isTodoEditable) {
+            toggleComplete(todo.id)
+        }
     }
 
     return (
